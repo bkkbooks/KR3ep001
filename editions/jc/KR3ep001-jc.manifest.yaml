@@ -1,0 +1,100 @@
+canonical_identifier: bkk:krp/KR3ep001/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ep001/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 北山醫案
+  identifiers:
+    krp: KR3ep001
+  tags:
+    kr-categories: KR3ep
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep001.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep001_000-jc.yaml, hash: 'sha256:3135490e93e4743dac250ecfc60e5ed8f10926d0f23b030063f0711d4bc78a94'}
+  - {seq: 1, filename: KR3ep001_001-jc.yaml, hash: 'sha256:e76a0159fa9004a065d98df957d53cc83c8655543d11ec2db1386fc43b90e5b4'}
+  - {seq: 2, filename: KR3ep001_002-jc.yaml, hash: 'sha256:4e869d42e9dd3bbdee9a02adff3390d0b8ec7cd7a9fb0bad4096b05a21665bcc'}
+  - {seq: 0, filename: KR3ep001_000-jc.yaml, hash: 'sha256:22f28c8eb8cc5a0f6810b7df1d25183b87b8149868e7448492deb7d627ac07d3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep001_000-jc.markers.yaml, hash: 'sha256:f3600669b2bfbf73c8f1f25d5ce97fed20b9912f9dc34aa7751253d936d199ce'}
+  - {seq: 1, role: markers, filename: assets/KR3ep001_001-jc.markers.yaml, hash: 'sha256:0a6c756c228984f968ce7da83ae9b73d6f654cda6122e9e0ced465f6525e27dc'}
+  - {seq: 2, role: markers, filename: assets/KR3ep001_002-jc.markers.yaml, hash: 'sha256:1bd900a4ad6958009583cea98c500136e4ad5b83c843b7fddb4c22569979e779'}
+  - {seq: 0, role: markers, filename: assets/KR3ep001_000-jc.markers.yaml, hash: 'sha256:f3600669b2bfbf73c8f1f25d5ce97fed20b9912f9dc34aa7751253d936d199ce'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep001_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 289
+  label: 凡例
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep001_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 10721
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ep001_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 18627
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ep001_jc_002-d4d2
+    span:
+    - body
+    - 2
+    - 11144
+  label: 治某侯病之案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep001_jc_002-d4d3
+    span:
+    - body
+    - 11144
+    - 18627
+  label: 卷下
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep001_jc_000-d5.h1s1
+    span:
+    - body
+    - 0
+    - 3886
+  label: 附錄
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep001_jc_000-d5d2
+    span:
+    - body
+    - 2
+    - 3886
+  label: 大明獨立老人用藥方
+  type: section
+  level: 2
+hash: sha256:bfd62c9ba88a4a1eda75e539e1f72ab35b57afdd69543a3c63230ad6ca67836c
