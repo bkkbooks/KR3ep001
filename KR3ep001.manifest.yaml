@@ -17,14 +17,14 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep001_000.yaml, hash: 'sha256:eb4f5650262234fc6af998bf6fae20a4621f65ae4887e8e546d11ade71d1cf06'}
-  - {seq: 1, filename: KR3ep001_001.yaml, hash: 'sha256:ffce0d79f177ca362150dcd033b2e834c16f5fda235366887bc9502f33f01e46'}
-  - {seq: 2, filename: KR3ep001_002.yaml, hash: 'sha256:cb89bdf7563242267c7f8e75eb356e07f1caaaae832fb91d2944308923863fd7'}
-  - {seq: 0, filename: KR3ep001_000.yaml, hash: 'sha256:eb4f5650262234fc6af998bf6fae20a4621f65ae4887e8e546d11ade71d1cf06'}
+  - {seq: 0, filename: KR3ep001_000.yaml, hash: 'sha256:22f28c8eb8cc5a0f6810b7df1d25183b87b8149868e7448492deb7d627ac07d3'}
+  - {seq: 1, filename: KR3ep001_001.yaml, hash: 'sha256:e76a0159fa9004a065d98df957d53cc83c8655543d11ec2db1386fc43b90e5b4'}
+  - {seq: 2, filename: KR3ep001_002.yaml, hash: 'sha256:4e869d42e9dd3bbdee9a02adff3390d0b8ec7cd7a9fb0bad4096b05a21665bcc'}
+  - {seq: 0, filename: KR3ep001_000.yaml, hash: 'sha256:22f28c8eb8cc5a0f6810b7df1d25183b87b8149868e7448492deb7d627ac07d3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep001_000.markers.yaml, hash: 'sha256:1a75a232bf3da6f3fc417c4b8a1d9394f2f76f4bcf79b091564a9cde58e1ee77'}
-  - {seq: 1, role: markers, filename: assets/KR3ep001_001.markers.yaml, hash: 'sha256:7edc3f60540c3a11fb1b67fd01c81d29f2934500bb87105b1664357f766d953a'}
-  - {seq: 2, role: markers, filename: assets/KR3ep001_002.markers.yaml, hash: 'sha256:ba9e4ca6c716ae4c7b60d10984d7b58ffa3cdcce379c4adf2fcd0c65cf27cce9'}
+  - {seq: 0, role: markers, filename: assets/KR3ep001_000.markers.yaml, hash: 'sha256:935f43199e691ca62866f9697fe1d82abf94c52f17cde8993b208a2c9dabb27b'}
+  - {seq: 1, role: markers, filename: assets/KR3ep001_001.markers.yaml, hash: 'sha256:bb0aa2aa9c2860d0dedbd799e99dcaa11d55a197ced6a92857d0e282ef692b94'}
+  - {seq: 2, role: markers, filename: assets/KR3ep001_002.markers.yaml, hash: 'sha256:83a9d3009d313bc9b3cccd1507323d37f639e2c30a5946f90b1a0b53beb6cbb3'}
 table_of_contents:
 - ref:
     seq: 0
@@ -96,7 +96,4 @@ table_of_contents:
   label: 大明獨立老人用藥方
   type: section
   level: 2
-hash: sha256:4723d90c04181a8fdcaf8d3d2dc5395d86cb7e1dcd36c91178e80e4f41853691
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3e886270660a2398e61f4d4e89c3c9ec52b766051729373bc2ba5e93c0c78a95
