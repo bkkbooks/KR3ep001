@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep001/v1
 canonical_location: https://kanripo.org/bkk/KR3ep001/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 北山醫案
   identifiers:
@@ -17,14 +17,14 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep001_000.yaml, hash: 'sha256:22f28c8eb8cc5a0f6810b7df1d25183b87b8149868e7448492deb7d627ac07d3'}
-  - {seq: 1, filename: KR3ep001_001.yaml, hash: 'sha256:e76a0159fa9004a065d98df957d53cc83c8655543d11ec2db1386fc43b90e5b4'}
-  - {seq: 2, filename: KR3ep001_002.yaml, hash: 'sha256:4e869d42e9dd3bbdee9a02adff3390d0b8ec7cd7a9fb0bad4096b05a21665bcc'}
-  - {seq: 0, filename: KR3ep001_000.yaml, hash: 'sha256:22f28c8eb8cc5a0f6810b7df1d25183b87b8149868e7448492deb7d627ac07d3'}
+  - {seq: 0, filename: KR3ep001_000.yaml, hash: 'sha256:8abaf88d07a35031ef3c7cdda5c3ecd08586fd7ffa927828c11bbd38f95ef351'}
+  - {seq: 1, filename: KR3ep001_001.yaml, hash: 'sha256:e95ee9e9366b186acccd868b5e7a8bed2106aa01728fd558db35c6d8cf80224c'}
+  - {seq: 2, filename: KR3ep001_002.yaml, hash: 'sha256:ec28675a7b2ce1e4f81ffb0c3cf79efb3c5d1aa1ee53e0cd5aa6a1b289e31bc2'}
+  - {seq: 0, filename: KR3ep001_000.yaml, hash: 'sha256:8abaf88d07a35031ef3c7cdda5c3ecd08586fd7ffa927828c11bbd38f95ef351'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep001_000.markers.yaml, hash: 'sha256:935f43199e691ca62866f9697fe1d82abf94c52f17cde8993b208a2c9dabb27b'}
-  - {seq: 1, role: markers, filename: assets/KR3ep001_001.markers.yaml, hash: 'sha256:bb0aa2aa9c2860d0dedbd799e99dcaa11d55a197ced6a92857d0e282ef692b94'}
-  - {seq: 2, role: markers, filename: assets/KR3ep001_002.markers.yaml, hash: 'sha256:83a9d3009d313bc9b3cccd1507323d37f639e2c30a5946f90b1a0b53beb6cbb3'}
+  - {seq: 0, role: markers, filename: assets/KR3ep001_000.markers.yaml, hash: 'sha256:cf2d90f2e98a9a2f7ab3dded4878e33433582a7a6b97d65bd48da43b61051cea'}
+  - {seq: 1, role: markers, filename: assets/KR3ep001_001.markers.yaml, hash: 'sha256:0fc777cd9c0bdb4ee696a32a5d2e90d1bbcd534b026f776e2ff5c3d8064a9e81'}
+  - {seq: 2, role: markers, filename: assets/KR3ep001_002.markers.yaml, hash: 'sha256:acd78a763691111b7d1fe66b586dde5f1256985e0f0f6f78ed2e0dab8d7731a1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -96,4 +96,7 @@ table_of_contents:
   label: 大明獨立老人用藥方
   type: section
   level: 2
-hash: sha256:3e886270660a2398e61f4d4e89c3c9ec52b766051729373bc2ba5e93c0c78a95
+hash: sha256:ff0dc4df23b91922134e7816bc9ad4d0659ad9ce08fd78d818c35a5b7e5b6fcf
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
