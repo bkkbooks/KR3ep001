@@ -22,10 +22,9 @@ assets:
   - {seq: 2, filename: KR3ep001_002-jc.yaml, hash: 'sha256:4e869d42e9dd3bbdee9a02adff3390d0b8ec7cd7a9fb0bad4096b05a21665bcc'}
   - {seq: 0, filename: KR3ep001_000-jc.yaml, hash: 'sha256:22f28c8eb8cc5a0f6810b7df1d25183b87b8149868e7448492deb7d627ac07d3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep001_000-jc.markers.yaml, hash: 'sha256:f3600669b2bfbf73c8f1f25d5ce97fed20b9912f9dc34aa7751253d936d199ce'}
+  - {seq: 0, role: markers, filename: assets/KR3ep001_000-jc.markers.yaml, hash: 'sha256:56d106531722dbe2eff204a474a56979c7668be3841ec7d24af36fc6b9ff5e7f'}
   - {seq: 1, role: markers, filename: assets/KR3ep001_001-jc.markers.yaml, hash: 'sha256:0a6c756c228984f968ce7da83ae9b73d6f654cda6122e9e0ced465f6525e27dc'}
-  - {seq: 2, role: markers, filename: assets/KR3ep001_002-jc.markers.yaml, hash: 'sha256:1bd900a4ad6958009583cea98c500136e4ad5b83c843b7fddb4c22569979e779'}
-  - {seq: 0, role: markers, filename: assets/KR3ep001_000-jc.markers.yaml, hash: 'sha256:f3600669b2bfbf73c8f1f25d5ce97fed20b9912f9dc34aa7751253d936d199ce'}
+  - {seq: 2, role: markers, filename: assets/KR3ep001_002-jc.markers.yaml, hash: 'sha256:3be70470a840fb6b58c3b01df770ce1cd04b22a594ab75c264825bb3541e9bad'}
 table_of_contents:
 - ref:
     seq: 0
@@ -97,4 +96,4 @@ table_of_contents:
   label: 大明獨立老人用藥方
   type: section
   level: 2
-hash: sha256:bfd62c9ba88a4a1eda75e539e1f72ab35b57afdd69543a3c63230ad6ca67836c
+hash: sha256:313d811f6457c8794c3ecb21292c3e6676f808f86adfdd1a8976147160894aec
